@@ -7,7 +7,7 @@ This repository has just been started from the add-on template and holds no engi
 ## Requirements
 
 - PHP 8.4 or later
-- Statamic 6.35 or later
+- Statamic 6.43.2 or later
 
 ## Installation
 
