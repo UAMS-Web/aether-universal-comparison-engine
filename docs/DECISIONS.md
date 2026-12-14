@@ -50,9 +50,9 @@ Oldest first, one entry per closed decision, so **a new entry is appended to the
 
 **Decision.** `composer.json` requires `statamic/cms` `^6.43.2`, as every repository of the organization does.
 
-**Why.** `uams-web/patches-statamic-cms` pins an exact 6.43 release and the version in use is 6.43 or later, so nothing tested the older releases the constraint allowed.
+**Why.** The repository owner decided it for every repository on 2026-12-14: `uams-web/patches-statamic-cms` pins an exact 6.43 release and the version in use is 6.43 or later.
 
-**Rejected.** Keeping `^6.35`: a floor no run installs is a promise nothing checks.
+**Rejected.** Keeping `^6.35`: the `Compatibility (lowest statamic/cms)` job did test `v6.35.0`, but no install in use runs a release that old.
 
 **Companion.** `UAMS-Web/aether-universal-comparison-engine#16`.
 
