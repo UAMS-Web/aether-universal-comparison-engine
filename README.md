@@ -11,6 +11,8 @@ This repository has just been started from the add-on template and holds no engi
 
 ## Installation
 
+**No version can be installed yet**: there is no release. Once there is one, the package installs with:
+
 ```bash
 composer require uams-web/aether-universal-comparison-engine
 ```
